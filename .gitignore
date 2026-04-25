@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+
+# Model checkpoints and large outputs
+results/qwen3_06b_*/
+results/*.json
+results/*.md
+data/calibration/*.pt
+
+# Env
+env/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

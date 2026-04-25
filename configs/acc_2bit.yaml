@@ -1,0 +1,10 @@
+mode: acc
+wbits: 2
+groupsize: -1
+bcq_round: 50
+calibration_samples: 128
+calibration_seqlen: 2048
+seed: 42
+skip_layers:
+  - lm_head
+  - model.embed_tokens
